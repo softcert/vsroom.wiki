@@ -1,7 +1,6 @@
 # What is VSRoom
 
-VSRoom is a toolkit for collecting, aggregating and visualizing data from a number of monitoring systems, to clar
-ify the issues of critical services.
+VSRoom is a toolkit for collecting, aggregating and visualizing data from a number of monitoring systems, to clarify the issues of critical services.
 
 With VSRoom you can:
  * Retrieve monitoring information from several sources:
@@ -9,13 +8,11 @@ With VSRoom you can:
   * periodic (such as Email reports),  or
   * request/response (such as HTTP).
 
- * You can then aggregate that information based on different keys,  such as critical service types, critical ser
-vice sectors, issue types (delays, interruptions etc)
+ * You can then aggregate that information based on different keys,  such as critical service types, critical service sectors, issue types (delays, interruptions etc)
  * Visualize the collected data on charts, maps, classification views and more.
 
 VSRoom features include:
- * Fully modular (you can utilize different readers, parsers, transports, splitters, combiners in a pipe-like man
-ner)
+ * Fully modular (you can utilize different readers, parsers, transports, splitters, combiners in a pipe-like manner)
  * Scalable: you can distribute the work to different machines and different geolocations
  * Observable: you can use your favourite XMPP client to observe the bots at work
  * Flexible: you can tailor your visualizations to match your needs.
